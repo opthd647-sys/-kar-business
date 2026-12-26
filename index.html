@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b31">
+  <title>کار و بزنس | Kar Business</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Kar Business">
+      <span class="brand-mark">K</span>
+      <span><strong data-i18n="brand">کار و بزنس</strong><small>Kar Business</small></span>
+    </a>
+    <div class="top-actions">
+      <label class="searchbox"><span>⌕</span><input id="search" data-i18n-placeholder="search" placeholder="گەڕان لە خزمەتگوزارییەکان..." /></label>
+      <select id="language" aria-label="Language">
+        <option value="ku">کوردی</option><option value="en">English</option><option value="ar">العربية</option>
+      </select>
+      <button class="avatar" title="Profile">KB</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="side-label" data-i18n="menu">پەڕەکان</div>
+      <button class="nav-item active" data-view="home"><span>⌂</span><b data-i18n="home">سەرەتا</b></button>
+      <button class="nav-item" data-view="services"><span>▦</span><b data-i18n="services">خزمەتگوزارییەکان</b></button>
+      <button class="nav-item" data-view="market"><span>◇</span><b data-i18n="market">بازاڕ</b></button>
+      <button class="nav-item" data-view="earnings"><span>↗</span><b data-i18n="earnings">داهاتم</b></button>
+      <div class="side-label second" data-i18n="workspace">شوێنی کار</div>
+      <button class="nav-item" data-view="favorites"><span>♡</span><b data-i18n="favorites">دڵخوازەکانم</b></button>
+      <button class="nav-item" data-view="recent"><span>◷</span><b data-i18n="recent">دوایین بەکارهاتووەکان</b></button>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-icon">?</span><b data-i18n="help">یارمەتی پێویستە؟</b><small data-i18n="helpText">یارمەتی و ڕێنمایی بەکارهێنان</small></div>
+        <small class="version">Kar Business · Preview 0.1</small>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section id="home-view" class="view active">
+        <div class="welcome-row">
+          <div><p class="eyebrow" data-i18n="welcomeEyebrow">بەخێربێیت بۆ شوێنی کارەکەت</p>
+            <h1 data-i18n="welcome">هەموو کارەکانت، لە یەک شوێن</h1>
+            <p class="subhead" data-i18n="welcomeText">ئامرازەکانت بە ئاسانی بەکاربهێنە، کاروبارەکەت ڕێکبخە و کاتت بپارێزە.</p></div>
+          <div class="welcome-art"><div class="art-orbit">K</div><span class="art-dot dot-one"></span><span class="art-dot dot-two"></span></div>
+        </div>
+        <div class="quick-stats">
+          <article class="stat"><span class="stat-icon green">▦</span><div><small data-i18n="toolsAvailable">گروپی خزمەتگوزاری</small><strong>5</strong></div></article>
+          <article class="stat"><span class="stat-icon blue">♡</span><div><small data-i18n="yourFavorites">دڵخوازەکانت</small><strong id="favorite-count">0</strong></div></article>
+          <article class="stat"><span class="stat-icon amber">◷</span><div><small data-i18n="recentTools">ئامرازی بەکارهاتوو</small><strong id="recent-count">0</strong></div></article>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="organized">بە شێوەیەکی ڕێکخراو</p><h2 data-i18n="explore">خزمەتگوزارییەکان بگەڕێ</h2></div><button class="text-button" data-view="services" data-i18n="viewAll">بینینی هەموو ←</button></div>
+        <div id="category-grid" class="category-grid"></div>
+        <div class="promo-strip"><div><span class="promo-tag" data-i18n="comingSoon">بەشی نوێ</span><h3 data-i18n="marketPromo">خزمەتگوزاری و بەرهەمەکانت لە بازاڕدا پیشان بدە</h3><p data-i18n="marketPromoText">لە داهاتوودا دەتوانیت وەک فرۆشیار بەشداری بکەیت و کڕیار بدۆزیتەوە.</p></div><button class="button button-light" data-view="market" data-i18n="openMarket">کردنەوەی بازاڕ</button></div>
+      </section>
+
+      <section id="services-view" class="view">
+        <div class="page-heading"><p class="eyebrow" data-i18n="allTools">هەموو ئامرازەکان</p><h1 data-i18n="services">خزمەتگوزارییەکان</h1><p class="subhead" data-i18n="servicesIntro">هەر ئامرازێک لە گروپی تایبەتی خۆیدا بدۆزەرەوە.</p></div>
+        <div id="all-categories" class="category-grid"></div>
+      </section>
+
+      <section id="market-view" class="view">
+        <div class="page-heading"><p class="eyebrow" data-i18n="marketplace">بازاڕی دیجیتاڵ</p><h1 data-i18n="market">بازاڕ</h1><p class="subhead" data-i18n="marketIntro">شوێنێک بۆ پیشاندانی کاڵا و خزمەتگوزارییەکان. ئەم بەشە لە قۆناغی داهاتوودا چالاک دەکرێت.</p></div>
+        <div class="empty-panel"><div class="empty-icon">◇</div><h2 data-i18n="marketSoon">بازاڕەکە ئامادە دەکرێت</h2><p data-i18n="marketSoonText">فرۆشیاران دەتوانن کاڵا و خزمەتگوزاری تۆمار بکەن؛ سیستەمی پارەدان و کۆمسیۆن پێش چالاککردن تاقی دەکرێتەوە.</p><span class="status-pill" data-i18n="planned">لە پلانداناندا</span></div>
+      </section>
+
+      <section id="earnings-view" class="view">
+        <div class="page-heading"><p class="eyebrow" data-i18n="ownerArea">بەشی داهات</p><h1 data-i18n="earnings">داهاتم</h1><p class="subhead" data-i18n="earningsIntro">ڕاپۆرتی داهات و کۆمسیۆن دوای پەیوەستکردنی پارەدان لێرە پیشان دەدرێت.</p></div>
+        <div class="empty-panel"><div class="empty-icon">↗</div><h2 data-i18n="earningsSetup">سیستەمی داهات هێشتا پەیوەست نەکراوە</h2><p data-i18n="earningsSetupText">هیچ پارەدانێک لەم پێشبینینەدا وەرناگیرێت. پێش چالاککردنی فرۆشتن، دڵنیایی لە دابینکەری پارەدان و شێوازی گەڕاندنەوەی پارە دەکرێتەوە.</p><span class="status-pill" data-i18n="demoOnly">پێشبینین ـ داهاتی ڕاستەقینە نییە</span></div>
+      </section>
+
+      <section id="favorites-view" class="view">
+        <div class="page-heading"><p class="eyebrow" data-i18n="saved">پاشەکەوتکراو</p><h1 data-i18n="favorites">دڵخوازەکانم</h1></div><div id="favorite-list" class="category-grid"></div>
+      </section>
+      <section id="recent-view" class="view">
+        <div class="page-heading"><p class="eyebrow" data-i18n="history">مێژووی بەکارهێنان</p><h1 data-i18n="recent">دوایین بەکارهاتووەکان</h1></div><div id="recent-list" class="category-grid"></div>
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
